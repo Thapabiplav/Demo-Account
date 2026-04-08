@@ -1,0 +1,401 @@
+/* ---------- GENERAL STYLES ---------- */
+
+/* Print area styling - visible by default */
+.print-area {
+  visibility: visible;
+}
+
+/* Voucher Entry Form Styling */
+.voucher-entry-form input,
+.voucher-entry-form select {
+  height: 38px;
+  font-size: 14px;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db !important;
+  border-radius: 4px !important;
+  transition: all 0.2s ease !important;
+}
+
+.voucher-entry-form input:focus,
+.voucher-entry-form select:focus {
+  outline: none !important;
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+/* Enhanced Reports Section Styling */
+.bg-white.p-4.rounded.shadow.mb-4 {
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%) !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.3s ease !important;
+}
+
+.bg-white.p-4.rounded.shadow.mb-4:hover {
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1), 0 3px 6px rgba(0, 0, 0, 0.08) !important;
+  transform: translateY(-2px) !important;
+}
+
+/* Enhanced grid layout for reports */
+.grid.grid-cols-1.md\:grid-cols-5.gap-3 {
+  gap: 1rem !important;
+}
+
+/* Enhanced select styling */
+select.border.p-2.rounded,
+select.border.p-2.rounded.min-w-\[180px\] {
+  border-radius: 8px !important;
+  height: 42px !important;
+  border: 2px solid #e5e7eb !important;
+  padding: 10px 16px !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  background-color: #ffffff !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+select.border.p-2.rounded:hover,
+select.border.p-2.rounded.min-w-\[180px\]:hover {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 2px 6px rgba(59, 130, 246, 0.15) !important;
+  transform: translateY(-1px) !important;
+}
+
+select.border.p-2.rounded:focus,
+select.border.p-2.rounded.min-w-\[180px\]:focus {
+  outline: none !important;
+  border: 2px solid #3b82f6 !important;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* ---------- NEPALI DATE PICKER STYLING ---------- */
+
+/* Input wrapper ensures calendar popup positions correctly */
+.fiscal-year-manager .nepali-date-picker-wrapper,
+.voucher-entry-form .nepali-date-picker-wrapper {
+  position: relative !important;
+  display: inline-block !important;
+  width: 100% !important;
+  z-index: 1 !important;
+}
+
+/* Input fields for fiscal year */
+#nepali-start-date-input,
+#nepali-end-date-input,
+#edit-nepali-start-date-input,
+#edit-nepali-end-date-input {
+  border-radius: 4px !important;
+  height: 38px !important;
+  width: 100% !important;
+  border: 1px solid #d1d5db !important;
+  padding: 8px 40px 8px 12px !important;
+  font-size: 14px !important;
+  background-color: #ffffff !important;
+  cursor: text !important;
+  transition: all 0.2s ease !important;
+}
+
+#nepali-start-date-input:focus,
+#nepali-end-date-input:focus,
+#edit-nepali-start-date-input:focus,
+#edit-nepali-end-date-input:focus {
+  outline: none !important;
+  border: 2px solid #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+/* Placeholder styling */
+#nepali-start-date-input::placeholder,
+#nepali-end-date-input::placeholder,
+#edit-nepali-start-date-input::placeholder,
+#edit-nepali-end-date-input::placeholder {
+  color: #9ca3af !important;
+  font-style: normal !important;
+  opacity: 1 !important;
+}
+
+/* Calendar trigger button styling */
+.fiscal-year-manager .calendar-trigger-btn,
+.voucher-entry-form .calendar-trigger-btn {
+  position: absolute !important;
+  right: 8px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 24px !important;
+  height: 24px !important;
+  background: none !important;
+  border: 1px solid #d1d5db !important;
+  cursor: pointer !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 16px !important;
+  color: #6b7280 !important;
+  transition: color 0.2s ease !important;
+}
+
+.fiscal-year-manager .calendar-trigger-btn:hover,
+.voucher-entry-form .calendar-trigger-btn:hover {
+  color: #3b82f6 !important;
+}
+
+/* Calendar dropdown styling */
+.fiscal-year-manager .ndp-calendar,
+.fiscal-year-manager .ndp-calendar-popup,
+.voucher-entry-form .ndp-calendar,
+.voucher-entry-form .ndp-calendar-popup {
+  z-index: 99999 !important;
+  position: absolute !important;
+  top: 100% !important;
+  left: 0 !important;
+  background: white !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10 -5px rgba(0, 0, 0, 0.04) !important;
+  padding: 16px !important;
+  margin-top: 2px !important;
+  max-width: none !important;
+  width: auto !important;
+}
+
+/* Ensure proper stacking context in tables (edit mode) */
+.fiscal-year-table-container table .ndp-calendar,
+.fiscal-year-table-container table .ndp-calendar-popup {
+  z-index: 999999 !important;
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  background: white !important;
+  border: 2px solid #3b82f6 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+  padding: 20px !important;
+  max-width: 400px !important;
+  width: 90vw !important;
+  max-height: 80vh !important;
+  overflow-y: auto !important;
+}
+
+/* ---------- BUTTON STYLING ---------- */
+.bg-indigo-600.text-white.px-4.py-2.rounded {
+  background: linear-gradient(135deg, #4f46e5, #3b82f6) !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  box-shadow: 0 4px 6px rgba(79, 70, 229, 0.3) !important;
+}
+
+.bg-indigo-600.text-white.px-4.py-2.rounded:hover {
+  background: linear-gradient(135deg, #2563eb, #1e40af) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 8px rgba(59, 130, 246, 0.4) !important;
+}
+
+.bg-indigo-600.text-white.px-4.py-2.rounded:active {
+  transform: translateY(0) !important;
+  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3) !important;
+}
+
+/* ---------- REPORT FONT SIZES ---------- */
+
+/* Smaller font sizes for all report components */
+.print-area table {
+  font-size: 11px !important;
+}
+
+.print-area th,
+.print-area td {
+  font-size: 11px !important;
+  padding: 4px 6px !important;
+}
+
+.print-area .text-center h1,
+.print-area .text-center h2,
+.print-area .text-center h3 {
+  font-size: 14px !important;
+}
+
+.print-area .text-center p {
+  font-size: 11px !important;
+}
+
+/* Specific font sizes for report headers */
+.print-area .text-center {
+  font-size: 11px !important;
+}
+
+/* Smaller font for account names and amounts */
+.print-area .font-mono {
+  font-size: 10px !important;
+}
+
+.print-area .text-sm {
+  font-size: 9px !important;
+}
+
+/* Smaller font for group headers */
+.print-area .font-bold {
+  font-size: 11px !important;
+}
+
+/* Smaller font for totals */
+.print-area tfoot td {
+  font-size: 11px !important;
+}
+
+/* ---------- PRINT STYLING ---------- */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
+  /* Hide everything by default */
+  body * {
+    visibility: hidden !important;
+  }
+
+  /* Show only print area content */
+  .print-area,
+  .print-area * {
+    visibility: visible !important;
+  }
+
+  .print-area {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    background: white !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Report header styling */
+  .print-area .text-center {
+    text-align: center !important;
+    margin-bottom: 15px !important;
+  }
+
+  .print-area .text-center h1 {
+    font-size: 14px !important;
+    font-weight: bold !important;
+    margin: 0 0 5px 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  .print-area .text-center h2 {
+    font-size: 12px !important;
+    font-weight: bold !important;
+    margin: 0 0 5px 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  .print-area .text-center p {
+    font-size: 10px !important;
+    margin: 2px 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  /* Table styling for print */
+  .print-area table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    font-size: 9px !important;
+    margin: 0 !important;
+  }
+
+  .print-area th,
+  .print-area td {
+    font-size: 9px !important;
+    padding: 2px 4px !important;
+    border: 1px solid #000 !important;
+    vertical-align: top !important;
+  }
+
+  .print-area th {
+    background-color: #f5f5f5 !important;
+    font-weight: bold !important;
+    text-align: center !important;
+  }
+
+  .print-area .font-mono {
+    font-size: 8px !important;
+    font-family: monospace !important;
+  }
+
+  .print-area .text-sm {
+    font-size: 8px !important;
+  }
+
+  .print-area .font-bold {
+    font-size: 9px !important;
+    font-weight: bold !important;
+  }
+
+  .print-area tfoot td {
+    font-size: 9px !important;
+    font-weight: bold !important;
+    border-top: 2px solid #000 !important;
+  }
+
+  /* Hide all buttons and controls */
+  .print-area button,
+  .print-area .flex.justify-end.items-center.mb-4,
+  .print-area .flex.gap-3 {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  /* Ensure proper spacing */
+  .print-area .mb-4,
+  .print-area .mb-6 {
+    margin-bottom: 10px !important;
+  }
+
+  /* Remove shadows and borders from containers */
+  .print-area .bg-white,
+  .print-area .rounded,
+  .print-area .shadow {
+    background: white !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+
+  /* Ensure text is black for print */
+  .print-area * {
+    color: black !important;
+  }
+
+  /* Remove any background colors except for table headers */
+  .print-area .bg-gray-50 {
+    background-color: #f5f5f5 !important;
+  }
+
+  /* Ensure proper page breaks */
+  .print-area {
+    page-break-inside: avoid !important;
+  }
+
+  .print-area table {
+    page-break-inside: auto !important;
+  }
+
+  .print-area tr {
+    page-break-inside: avoid !important;
+    page-break-after: auto !important;
+  }
+}
